@@ -20,12 +20,14 @@
     "babel-loader": "^10.1.1",
     "nodemon": "^3.1.14"
   },
-  "scripts": {
-    "dev": "concurrently 'vite' \"nodemon server.js\"",
-    "build": "vite build",
-    "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
-    "preview": "vite preview"
-  },
+  
+"scripts": {
+  "dev": "concurrently 'vite' \"nodemon server.js\"",
+  "start": "node server.js",
+  "build": "vite build",
+  "lint": "eslint src --ext js,jsx --report-unused-disable-directives --max-warnings 0",
+  "preview": "vite preview"
+},
   "name": "mern_skeleton",
   "version": "1.0.0",
   "type": "module",

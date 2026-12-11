@@ -196,13 +196,17 @@ export default function Projects() {
               {/* Project image */}
               <div className="w-full h-40 flex items-center justify-center rounded-md bg-surface-2 overflow-hidden">
                 {image && (
+                  
                   <img
                     src={image}
                     alt={imageAlt}
                     loading="lazy"
+                    decoding="async"
+                    width={320}
+                    height={160}
                     className="max-w-[85%] max-h-[85%] object-contain rounded-md"
-                  />
-                )}
+                    />
+                    )}
               </div>
 
               {/* Project title */}
