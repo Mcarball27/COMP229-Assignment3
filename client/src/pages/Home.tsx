@@ -1,7 +1,4 @@
-// -----------------------------------------------------------------------------
-// Home.tsx — the landing page ("/").
-// Author: Martina Carballo
-// -----------------------------------------------------------------------------
+
 import { Link } from 'react-router-dom';
 import Logo from '../components/Logo';
 
@@ -53,9 +50,20 @@ export default function Home() {
         <h2>Mission Statement</h2>
 
         <p>
-            To build thoughtful, useful software with clean code and clear
-            problem-solving, and to keep improving every project I create
-            along the way.
+          To build thoughtful, useful software with clean code and clear
+          problem-solving, and to keep improving every project I create
+          along the way.
+        </p>
+      </div>
+
+      {/* Assignment 4 CI/CD demonstration update */}
+      <div className="card border-l-4 border-l-accent mt-6">
+        <h2>Portfolio Update — December 2026</h2>
+
+        <p>
+          My portfolio is now deployed online with React, Express,
+          and MongoDB. It includes interactive features,
+          project information, and education records.
         </p>
       </div>
 
